@@ -1,0 +1,17 @@
+{
+  "name": "myintro",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "mcp/server.js",
+  "scripts": {
+    "start": "node mcp/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Md. Mahfuzur Rahman",
+  "license": "ISC",
+  "description": "Personal MCP server that answers questions from a provided resume",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.23.0"
+  }
+}

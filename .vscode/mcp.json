@@ -1,0 +1,13 @@
+{
+  "servers": {
+    "about_myself": {
+      "command": "node",
+      "args": ["${workspaceFolder}/mcp/server.js"],
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "NODE_ENV": "development",
+        "PORT": "3333"
+      }
+    }
+  }
+}

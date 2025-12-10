@@ -1,0 +1,46 @@
+{
+  "name": "Md. Mahfuzur Rahman",
+  "nickname": "Mahfuz",
+  "title": "Software Engineer",
+  "contact": "mahfuzak08@gmail.com | +88 01719 455709 | github.com/mahfuzak08 | linkedin.com/in/md-mahfuzur-rahman-96ab20136",
+  "date_of_birth": "1987-07-28",
+  "summary": "Full-stack developer with 10+ years building web applications, APIs and automation tooling. Strong in TypeScript, Node.js, and cloud deployments.",
+  "skills": ["JavaScript", "TypeScript", "Node.js", "Express", "React", "SQL", "Git", "Docker", "PHP", "Laravel", "CodeIgniter"],
+  "experience": [
+    {
+      "title": "Lead Programmer",
+      "company": "ITL | ASCENT Group",
+      "period": "2023 - Present",
+      "description": "Lead backend development for the ITL | ASCENT Group software team. Improved reliability and reduced latency by 40% through architecture changes. Mentored junior engineers."
+    },
+    {
+      "title": "Senior Software Engineer",
+      "company": "ITL | ASCENT Group",
+      "period": "2015 - 2023",
+      "description": "Built RESTful APIs and internal tools. Worked on frontend features using React and TypeScript. Collaborated with product to ship features."
+    }
+  ],
+  "education": [
+    {
+      "degree": "M.Sc. in Information Technology",
+      "school": "University of Dhaka",
+      "period": "2013 - 2014"
+    },
+    {
+      "degree": "B.Sc. in Computer Science",
+      "school": "National University",
+      "period": "2004 - 2008"
+    },
+    {
+      "degree": "H.S.C. in Science",
+      "school": "Haji Mohammad Mohsin College",
+      "period": "2002 - 2004"
+    },
+    {
+      "degree": "S.S.C in Science",
+      "school": "Khulna Newsprint High School",
+      "period": "2000 - 2002"
+    }
+  ],
+  "text": "Md. Mahfuzur Rahman — Software Engineer. Skilled in Node.js, JavaScript, PHP, MySQL, MongoDB, and web development. Worked at ITL | ASCENT Group."
+}
